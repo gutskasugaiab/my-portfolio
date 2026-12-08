@@ -6,6 +6,18 @@
     "order": 1
   },
   {
+    "designerSlug": "asao",
+    "title": "GUTS1.0株式会社HP",
+    "siteUrl": "https://guts1-0.com/",
+    "order": 1
+  },
+  {
+    "designerSlug": "asao",
+    "title": "GUTS1.0LP",
+    "siteUrl": "https://guts1-0.com/lp/mainlp/",
+    "order": 1
+  },
+  {
     "designerSlug": "yamamoto",
     "title": "GUTSゲームHP",
     "siteUrl": "https://gutskasugaiab.github.io/GUTStrainingGames/",
@@ -27,6 +39,18 @@
     "designerSlug": "katouy",
     "title": "春日井つながり祭り来場者用",
     "siteUrl": "https://guts-web.github.io/kasugai-tsunagari-halloween/",
+    "order": 1
+  },
+  {
+    "designerSlug": "katouy",
+    "title": "さぽみん講座LP",
+    "siteUrl": "https://sapomin-lp.guts-2025-job.workers.dev/",
+    "order": 1
+  },
+  {
+    "designerSlug": "katouy",
+    "title": "cgutsLP",
+    "siteUrl": "https://cguts-straight.pages.dev/",
     "order": 1
   },
   {
