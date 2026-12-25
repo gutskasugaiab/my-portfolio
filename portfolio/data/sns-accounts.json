@@ -24,6 +24,30 @@
     "description": ""
   },
   {
+    "platform": "instagram",
+    "name": "グッズ販売",
+    "url": "https://www.instagram.com/guts1_goods/",
+    "description": ""
+  },
+  {
+    "platform": "instagram",
+    "name": "業務委託",
+    "url": "https://www.instagram.com/guts1.0_contractor/",
+    "description": ""
+  },
+  {
+    "platform": "instagram",
+    "name": "Brain宣伝",
+    "url": "https://www.instagram.com/guts1_brain/",
+    "description": ""
+  },
+  {
+    "platform": "instagram",
+    "name": "CGUTS",
+    "url": "https://www.instagram.com/cguts_1.0/",
+    "description": ""
+  },
+  {
     "platform": "youtube",
     "name": "いろんなしごと春日井",
     "url": "https://youtube.com/@gutsab-k1t",
@@ -36,14 +60,26 @@
     "description": ""
   },
   {
+    "platform": "youtube",
+    "name": "AI専門家",
+    "url": "https://www.youtube.com/@xeno_ryo_ai",
+    "description": ""
+  },
+  {
+    "platform": "youtube",
+    "name": "piano-healing",
+    "url": "https://www.youtube.com/@piano-healing-k6q",
+    "description": ""
+  },
+  {
     "platform": "tiktok",
-    "name": "xeno_ryo_ai",
+    "name": "AI専門家",
     "url": "https://www.tiktok.com/@xeno_ryo_ai",
     "description": ""
   },
   {
     "platform": "tiktok",
-    "name": "xeno_ai",
+    "name": "ミュージック",
     "url": "https://www.tiktok.com/@xeno_ai.music",
     "description": ""
   },
@@ -63,6 +99,30 @@
     "platform": "facebook",
     "name": "carenaviAI",
     "url": "https://www.facebook.com/profile.php?id=61585492525302",
+    "description": ""
+  },
+  {
+    "platform": "facebook",
+    "name": "グッズ販売",
+    "url": "https://www.facebook.com/profile.php?id=61593989083217",
+    "description": ""
+  },
+  {
+    "platform": "facebook",
+    "name": "業務委託",
+    "url": "https://www.facebook.com/profile.php?id=61594861106559",
+    "description": ""
+  },
+  {
+    "platform": "facebook",
+    "name": "Brain宣伝",
+    "url": "https://www.facebook.com/profile.php?id=61594517841046",
+    "description": ""
+  },
+  {
+    "platform": "facebook",
+    "name": "CGUTS",
+    "url": "https://www.facebook.com/profile.php?id=61597445863235",
     "description": ""
   }
 ]
